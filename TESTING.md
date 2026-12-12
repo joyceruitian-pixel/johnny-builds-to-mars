@@ -117,3 +117,31 @@ Tested in the local in-app Chromium browser on December 9, 2026, served from `ht
 | Restart works | PASS | Story progress reset while customization and sound preference remained. |
 
 Remaining checks: physical touchscreen gestures, actual child usability, Safari and Android audio voices, and a live GitHub Pages deployment are **NOT TESTED**.
+
+## December 12, 2026 — Creative expansion
+
+Tests below used the running site in the in-app browser. The isolated `127.0.0.1` test origin held demonstration designs; storage damage and full-storage simulations were done only there. Earlier test results above refer to the previous version.
+
+| Check | Status | Actual result |
+| --- | --- | --- |
+| Original story flow | PASS | Completed stars, supplies, garage puzzle, launch, Mars discoveries, and backpack, then reached the souvenir. |
+| Garage tap target | PASS | After moving its hit area, clicking a piece and the rocket outline changed the meter to 1/6. |
+| Drawing and refresh | PASS | A mouse drag produced a visible saved stroke in the shared SVG preview. After reload, the stroke was still present. |
+| Eraser and history | PASS | Eraser removed one stroke; Undo restored it and Redo removed it again. Clear drawing opened a confirmation dialog, which was canceled. |
+| Shape and color choices | PASS | A round silhouette and purple body appeared selected and changed the preview. |
+| Stickers | PASS | Added a heart sticker, enlarged and rotated it, used Undo and Redo, and dragged a sticker to a new saved position. Direction buttons were added after this check and have not been separately clicked. |
+| Name, patch, and dog | PASS | Entered “Nebula Noodle,” selected a shield and paw patch, and chose a blue bandana and antenna. The selected controls and preview updated. |
+| Same spaceship across story | PASS | The name and drawn stroke were present in launch, Mars, the snack ending, and the souvenir. On Mars, three stickers and the custom flag patch were present. The dog accessories were visible in the Mars and souvenir screenshots. |
+| Story picture export | PASS | The browser downloaded `my-mars-adventure.png`. The PNG was opened and visibly included the custom drawing, purple spaceship, heart sticker, fictional name, and paw patch. |
+| Gallery | PASS | Saved a completed adventure, reopened it with the drawn stroke and name, created another design, and saw three saved cards after a reload. The later multi-card check used a seeded completed-state fixture. |
+| Damaged storage | PASS | Broken JSON in the progress, creative, and gallery keys loaded a playable cover with no console error. |
+| Full storage | PASS | Simulated a storage quota error. The book stayed playable and displayed “Your story is still playable, but this browser could not save new artwork.” |
+| Desktop, portrait phone, sideways phone | PASS | Visually inspected the workshop at 1280 × 800, 360 × 640, and 844 × 390. The short studio sentence left a 510-pixel scene and 143-pixel story panel on the portrait phone. |
+| PNG screenshots | PASS | Captured the cover, workshop, Mars scene, and souvenir from the working site. Each PNG is under 4 MB. |
+| Console errors | PASS | No errors appeared in the in-app browser logs during the expansion playthrough and screenshot checks. |
+| Physical touch and stylus | NOT TESTED | No device was available. The in-app browser rejected `Input.dispatchTouchEvent`; mouse pointer input and tap alternatives were tested. |
+| New sticker direction buttons | PASS | The first live check exposed an invalid position. After fixing it, the right arrow moved a sticker from SVG x = 0.0 to x = 9.0 without changing y. |
+| Optional studio navigation after refresh | PASS | Clicked Next from the studio without drawing a new design, reloaded, and remained on page five. |
+| Reduced motion and narration on this version | NOT TESTED | These were tested in the earlier version, but not rerun after the expansion. Their original code and CSS remain. |
+| Live GitHub Pages | NOT TESTED | Files are static and use relative paths, but no live deployment was checked. |
+| Real child usability | NOT TESTED | No child feedback or usability session was collected. |

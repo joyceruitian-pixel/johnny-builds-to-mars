@@ -46,3 +46,13 @@
 - **Session cleanup:** Added cleanup for page-turn, toast, and status timers on page exit. Narration is treated as a temporary session state while the choice to use it is saved. Rocket-name undo now records one edit session instead of every typed character. Verified script syntax; timer behavior was also exercised during the browser playthrough.
 - **Final playthrough:** Completed the story with page gates, repeated-tap checks, refreshes during supplies and the puzzle, persistent rocket customization, SVG export, cover return, and restart. Restart cleared story activity and kept the rocket name, palette, and sound preference. No console errors appeared.
 - **Submission image:** Captured [submission-cover.png](submission-cover.png), a 1440 × 900 PNG of the finished cover at 606,247 bytes.
+
+## December 12, 2026 — Creative expansion
+
+- Added a drawing desk with 12 colors, pencil and brush sizes, an eraser, undo and redo, a tracing guide, and a clear confirmation. Original strokes stay on the spaceship in later scenes.
+- Added illustrated shape choices, more patterns, movable and adjustable stickers, name presets, and a random fictional name maker. The existing garage puzzle remains playable.
+- Added an optional mission patch and dog accessories. The patch appears on Johnny, the spaceship, the Mars flag, and the souvenir; the dog's chosen details appear through the story.
+- Reused one spaceship renderer for the workshop, garage completion, launch, Mars, ending, gallery, and PNG export. The drawing and stickers use scale-independent coordinates.
+- Added **My Space Adventures**, a local scrapbook for up to eight completed designs, with reopen, variation, new adventure, and confirmed deletion.
+- Fixed the garage puzzle's covered tap target, shortened the studio story text on phones, and added tested arrow buttons so stickers can be moved without dragging.
+- Captured real website PNGs for the expanded cover, workshop, personalized Mars scene, and final souvenir.

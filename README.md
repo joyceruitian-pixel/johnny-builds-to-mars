@@ -1,46 +1,57 @@
 # Johnny Builds to Mars
 
-An interactive, seven-page picture book by the fictional publisher Parker & Pine. Johnny and his dog dream of Mars, gather craft materials, assemble and decorate a **pretend** rocket, travel through an imaginary night sky, explore Mars, and discover that they forgot their snacks.
+A seven-page interactive picture book for Parker & Pine. Johnny and his dog dream of Mars, collect safe pretend craft supplies, make a fantasy spaceship, travel through an imaginary sky, explore Mars, and discover they forgot their snacks. The project uses only HTML, CSS, and vanilla JavaScript.
 
-The finished cover image for the assignment is [submission-cover.png](submission-cover.png).
+## MindDo.AI requirements
 
-## Client requirements and features
+1. The whole story can be read from cover to ending.
+2. Every story page has an interactive activity.
+3. Actions give immediate visual feedback.
+4. Previous and Next buttons make navigation clear.
+5. Readers make a spaceship that is personally meaningful.
+6. Their own spaceship appears again in the garage, launch, Mars scene, ending, gallery, and saved picture.
 
-- Static vanilla HTML, CSS, and JavaScript. No packages, accounts, trackers, or external services.
-- Original SVG character, rocket, scene, and paper artwork. No image downloads are needed.
-- One main interaction on every page, with optional discoveries. Craft supplies and puzzle pieces support tapping or dragging. Launch supports tapping or a short hold.
-- Eight rocket colors, four patterns, four window pictures, five sticker types, a rocket name, undo, reset, and randomize. The design appears in later scenes and the souvenir.
-- Progress, discoveries, customization, and sound preference are saved in browser local storage. Saved data is checked before use; storage failure leaves the book playable.
-- Narration uses the browser's speech synthesis. Small sounds use Web Audio after a user action. Both are optional.
-- The final page can download a self-contained SVG picture of the customized rocket.
+The garage puzzle and stars, supplies, launch, Mars discoveries, and backpack interactions still work. The creative studio is optional: children can use its ready-made spaceship and continue without drawing.
 
-## Design decisions
+## Creative workshop
 
-The book uses a continuous paper and cutout illustration style rather than separate game screens. Text stays in a paper panel, with large arrows and chapter dots. Stars, supplies, puzzle pieces, and Mars finds use gentle glow or motion cues. Every action also provides visual feedback and a short status message, so sound is never required. A quiet hint appears after ten seconds without interaction.
+The drawing desk offers six simple tabs:
 
-The rocket is the child's own creation. Choosing its colors, markings, stickers, window, and name makes it more meaningful when it reappears at launch, on Mars, on the final page, and in the saved picture. This is the **IKEA effect**: people often value something more after helping make it.
+- **Draw:** Draw on the body, window, nose, or fins with 12 colors, pencil or brush sizes, an eraser, undo and redo, optional tracing guide, and a clear confirmation. Strokes are saved as points so the original marks appear on the spaceship later.
+- **Build:** Pick the spaceship silhouette, nose, fins, window, and exterior pattern. The garage puzzle also supports tapping or dragging pieces into place.
+- **Decorate:** Choose body, trim, and accent colors. Add illustrated stickers, then drag them or use buttons to move, resize, turn, and remove them.
+- **Name:** Type an optional fictional name, pick a playful preset, or generate one. No real name or personal details are requested.
+- **Patch:** Make an optional mission patch with a shape, color, symbol, and border. It appears on Johnny, the spaceship, the Mars flag, and the final souvenir.
+- **Dog:** Choose a collar, bandana, pretend space accessory, and optional nickname. The dog keeps those details in later scenes.
 
-## Accessibility
+The supplies found on page two appear on the drawing desk. One shared SVG spaceship renderer uses the saved design in every scene, the gallery thumbnails, and the picture export. Drawn points and sticker positions are stored as scale-independent coordinates. The souvenir downloads as a PNG using the browser itself.
 
-The site has named buttons, keyboard focus outlines, arrow-key page navigation, tap alternatives to dragging and holding, 48-pixel navigation controls, status announcements for screen readers, and a reduced-motion CSS mode. Narration stops on page changes. The story remains usable if speech, audio, or local storage is unavailable. On phones, four large icon tabs put customization tools within easy reach. Unfinished pages guide the child to the next object before allowing the story to advance.
+## Why the creation matters
 
-## Run locally
+The reader does more than choose a color: they draw, assemble, decorate, and name the spaceship that carries Johnny and his dog through the story. Seeing their actual marks and choices again can make the adventure feel more special. This is an example of the **IKEA effect**, the idea that people often value something more when they helped make it.
 
-Open `index.html` directly, or serve this folder with:
+## Saving and accessibility
 
-```sh
-python3 -m http.server 8765
-```
+Reading progress, completed activities, sound choice, current design, drawings, stickers, mission patch, dog details, and a gallery of up to eight completed adventures are saved in this browser with localStorage. Creative data has a version number and is checked before rendering. Existing progress from the older save format is kept. If storage is damaged or full, the book stays playable and gives a friendly warning when new artwork cannot be saved. The gallery can reopen a saved design, start a fresh adventure, make a variation, or delete a saved page after confirmation.
 
-Then visit `http://localhost:8765/`.
+Controls have labels, visible keyboard focus, and large touch targets. Drawing uses pointer input for mouse, touch, or stylus. The garage puzzle and sticker tools have tap or button alternatives to dragging. Sound and narration are optional; visual feedback works while muted. Motion is reduced when the device requests it. The layout adapts to desktop, tablet, portrait phone, and sideways phone screens.
 
-## Publish with GitHub Pages
+## Run and publish
 
-Commit the files in this folder to a GitHub repository. In the repository's **Settings → Pages**, choose **Deploy from a branch**, choose the branch with these files, and select the root folder (`/`). All assets use relative paths, so a project URL works without changes.
+Open `index.html` directly, or run `python3 -m http.server 8765` in this folder and visit `http://localhost:8765/`.
+
+For GitHub Pages, commit this folder to a repository. In **Settings → Pages**, choose **Deploy from a branch** and select the branch and root (`/`) folder. The site uses relative file paths and has no build step, server, accounts, or paid API.
+
+## Submission screenshots
+
+These PNGs were captured from the running website and are each under 4 MB:
+
+- [Cover](submission-cover-expanded.png)
+- [Creative workshop](submission-workshop.png)
+- [Personalized Mars scene](submission-mars.png)
+- [Final souvenir](submission-souvenir.png)
+- [Example exported adventure picture](submission-adventure-picture.png)
 
 ## Known limitations
 
-- Browser speech voices vary, and some browsers need the first narration click before sound becomes available.
-- The exported picture is SVG. A viewer that does not support SVG may require conversion to PNG.
-- The scene art stretches slightly on narrow portrait screens so all touch targets remain visible.
-- Direct touch hardware and a real child usability session were not available for this implementation. The in-app browser also did not support touch-event injection. See [TESTING.md](TESTING.md) for tested behavior.
+Physical touchscreen and stylus hardware were unavailable for this check. The in-app browser could not inject touch events. Narration voices vary by browser. A live GitHub Pages deployment and real child usability session were not tested. See [TESTING.md](TESTING.md) for the exact checks performed.
