@@ -2,6 +2,8 @@
 
 An interactive, seven-page picture book by the fictional publisher Parker & Pine. Johnny and his dog dream of Mars, gather craft materials, assemble and decorate a **pretend** rocket, travel through an imaginary night sky, explore Mars, and discover that they forgot their snacks.
 
+The finished cover image for the assignment is [submission-cover.png](submission-cover.png).
+
 ## Client requirements and features
 
 - Static vanilla HTML, CSS, and JavaScript. No packages, accounts, trackers, or external services.
@@ -20,7 +22,7 @@ The rocket is the child's own creation. Choosing its colors, markings, stickers,
 
 ## Accessibility
 
-The site has named buttons, keyboard focus outlines, arrow-key page navigation, tap alternatives to dragging and holding, 48-pixel navigation controls, status announcements for screen readers, and a reduced-motion CSS mode. Narration stops on page changes. The story remains usable if speech, audio, or local storage is unavailable. The mobile customization tray scrolls independently when screen height is limited.
+The site has named buttons, keyboard focus outlines, arrow-key page navigation, tap alternatives to dragging and holding, 48-pixel navigation controls, status announcements for screen readers, and a reduced-motion CSS mode. Narration stops on page changes. The story remains usable if speech, audio, or local storage is unavailable. On phones, four large icon tabs put customization tools within easy reach. Unfinished pages guide the child to the next object before allowing the story to advance.
 
 ## Run locally
 
@@ -41,4 +43,4 @@ Commit the files in this folder to a GitHub repository. In the repository's **Se
 - Browser speech voices vary, and some browsers need the first narration click before sound becomes available.
 - The exported picture is SVG. A viewer that does not support SVG may require conversion to PNG.
 - The scene art stretches slightly on narrow portrait screens so all touch targets remain visible.
-- Direct touch hardware and a real child usability session were not available for this implementation. See [TESTING.md](TESTING.md) for tested behavior.
+- Direct touch hardware and a real child usability session were not available for this implementation. The in-app browser also did not support touch-event injection. See [TESTING.md](TESTING.md) for tested behavior.
