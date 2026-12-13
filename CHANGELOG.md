@@ -64,3 +64,8 @@
 - Removed the remaining pictograph emoji codepoints and replaced navigation, home, sound, and narration glyphs with original SVG icons.
 - Improved dialog focus restoration and moved the launch chapter label away from the spaceship illustration.
 - Captured `submission-screenshot.png` from the personalized drawing workshop and documented all thirteen rubric checks in `FINAL_RUBRIC.md`.
+
+## December 12, 2026 — Public submission
+
+- Published the project in a public GitHub repository and configured GitHub Pages from the `main` branch root.
+- Verified the live cover, first activity, local font, SVG controls, and build status.

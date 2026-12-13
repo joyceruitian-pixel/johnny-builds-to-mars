@@ -1,6 +1,6 @@
 # Final MindDo.AI rubric audit
 
-Local audit on December 12, 2026. “YES” means the source and the running local website supplied evidence. It does not claim physical-device or child testing. Public deployment is a separate submission requirement and remains unfinished.
+Local audit on December 12, 2026. “YES” means the source and the running local website supplied evidence. It does not claim physical-device or child testing. Public deployment was checked after the local audit.
 
 | # | Official question | Status | Implementation evidence and test | Limit |
 | --- | --- | --- | --- | --- |
@@ -20,4 +20,10 @@ Local audit on December 12, 2026. “YES” means the source and the running loc
 
 ## Submission gate
 
-**NOT READY TO SUBMIT.** The local project and `submission-screenshot.png` are prepared, but this checkout has no Git remote. The authenticated GitHub account has no matching project repository. No public repository or GitHub Pages URL can be verified yet. Physical touch, stylus input, real child usability, and the deployed site also remain untested.
+**READY TO SUBMIT.** All thirteen rubric items above were checked. The public repository and GitHub Pages site were verified on December 12, 2026. The deployed cover loaded, the first star changed its activity meter to 1/5, SVG arrows and local fonts loaded, and the browser reported no console errors. Physical touch, stylus input, and real child usability remain untested.
+
+Repository: https://github.com/joyceruitian-pixel/johnny-builds-to-mars
+
+Deployed book: https://joyceruitian-pixel.github.io/johnny-builds-to-mars/
+
+Selected screenshot: `submission-screenshot.png` (1280 × 800, 734,983 bytes).

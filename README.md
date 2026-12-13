@@ -36,6 +36,11 @@ Reading progress, completed activities, sound choice, current design, drawings, 
 
 Controls have labels, visible keyboard focus, and large touch targets. Drawing uses pointer input for mouse, touch, or stylus. The garage puzzle and sticker tools have tap or button alternatives to dragging. Sound and narration are optional; visual feedback works while muted. Motion is reduced when the device requests it. The layout adapts to desktop, tablet, portrait phone, and sideways phone screens.
 
+## Live project
+
+- [GitHub repository](https://github.com/joyceruitian-pixel/johnny-builds-to-mars)
+- [Read the deployed book](https://joyceruitian-pixel.github.io/johnny-builds-to-mars/)
+
 ## Run and publish
 
 Open `index.html` directly, or run `python3 -m http.server 8765` in this folder and visit `http://localhost:8765/`.
@@ -59,4 +64,4 @@ Johnny, his dog, the spaceship, the scenery, and interface icons are original SV
 
 ## Known limitations
 
-Physical touchscreen and stylus hardware were unavailable for this check. The in-app browser could not inject touch events. Narration voices vary by browser. A live GitHub Pages deployment and real child usability session were not tested. See [TESTING.md](TESTING.md) for the exact checks performed.
+Physical touchscreen and stylus hardware were unavailable for this check. The in-app browser could not inject touch events. Narration voices vary by browser. A real child usability session was not tested. The deployed cover and first-page interaction were checked, but the full story was not replayed on the live URL. See [TESTING.md](TESTING.md) for the exact checks performed.

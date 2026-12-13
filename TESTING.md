@@ -160,3 +160,12 @@ Tests below used the running site in the in-app browser. The isolated `127.0.0.1
 | Console errors during final cover, workshop, and launch checks | PASS | Browser log returned no errors. |
 | Physical touch, stylus, child usability | NOT TESTED | No physical device or child session was available. |
 | Public repository and Pages smoke test | NOT TESTED | This checkout has no Git remote or matching GitHub repository; there is no deployment URL to verify. |
+
+## December 12, 2026 — GitHub Pages deployment
+
+| Check | Status | Actual result |
+| --- | --- | --- |
+| Public repository | PASS | `gh repo view` reported `https://github.com/joyceruitian-pixel/johnny-builds-to-mars` as PUBLIC, with `main` as its default branch. |
+| Pages build | PASS | GitHub Pages API reported the latest build as `built`; the published URL returned HTTP 200. |
+| Live browser smoke test | PASS | The deployed cover opened; on page one, activating the first star changed the meter to 1/5. SVG arrows and Fraunces computed in the browser; no console errors appeared. |
+| Deployed full story | NOT TESTED | The complete story was tested locally, but only a smoke test was run on the public URL. |
