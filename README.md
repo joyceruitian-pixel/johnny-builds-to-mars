@@ -1,6 +1,6 @@
 # Johnny Builds to Mars
 
-A seven-page interactive picture book for Parker & Pine. Johnny and his dog dream of Mars, collect safe pretend craft supplies, make a fantasy spaceship, travel through an imaginary sky, explore Mars, and discover they forgot their snacks. The project uses only HTML, CSS, and vanilla JavaScript.
+A seven-page interactive picture book by Parker & Pine. Johnny and his dog dream of Mars, collect safe pretend craft supplies, make a fantasy spaceship, travel through an imaginary sky, explore Mars, and discover they forgot their snacks. The project uses only HTML, CSS, and vanilla JavaScript.
 
 ## MindDo.AI requirements
 
@@ -24,7 +24,7 @@ The drawing desk offers six simple tabs:
 - **Patch:** Make an optional mission patch with a shape, color, symbol, and border. It appears on Johnny, the spaceship, the Mars flag, and the final souvenir.
 - **Dog:** Choose a collar, bandana, pretend space accessory, and optional nickname. The dog keeps those details in later scenes.
 
-The supplies found on page two appear on the drawing desk. One shared SVG spaceship renderer uses the saved design in every scene, the gallery thumbnails, and the picture export. Drawn points and sticker positions are stored as scale-independent coordinates. The souvenir downloads as a PNG using the browser itself.
+Stars glow when touched, supplies visibly enter the basket, pieces snap into place, and the page meter fills as readers finish an activity. Quiet visual hints help readers find the next action. The supplies found on page two appear on the drawing desk. One shared SVG spaceship renderer uses the saved design in every scene, the gallery thumbnails, and the picture export. Drawn points and sticker positions are stored as scale-independent coordinates. The souvenir downloads as a PNG using the browser itself.
 
 ## Why the creation matters
 
@@ -46,11 +46,16 @@ For GitHub Pages, commit this folder to a repository. In **Settings → Pages**,
 
 These PNGs were captured from the running website and are each under 4 MB:
 
+- [Selected submission screenshot](submission-screenshot.png)
 - [Cover](submission-cover-expanded.png)
 - [Creative workshop](submission-workshop.png)
 - [Personalized Mars scene](submission-mars.png)
 - [Final souvenir](submission-souvenir.png)
 - [Example exported adventure picture](submission-adventure-picture.png)
+
+## Artwork and fonts
+
+Johnny, his dog, the spaceship, the scenery, and interface icons are original SVG or CSS artwork made for this project. The paper texture is also a local SVG asset. Fraunces and Nunito are locally hosted fonts from the Google Fonts repository, each distributed under the SIL Open Font License; the license files are in `assets/fonts/`. No font loads from another website while reading.
 
 ## Known limitations
 

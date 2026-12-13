@@ -56,3 +56,11 @@
 - Added **My Space Adventures**, a local scrapbook for up to eight completed designs, with reopen, variation, new adventure, and confirmed deletion.
 - Fixed the garage puzzle's covered tap target, shortened the studio story text on phones, and added tested arrow buttons so stickers can be moved without dragging.
 - Captured real website PNGs for the expanded cover, workshop, personalized Mars scene, and final souvenir.
+
+## December 12, 2026 — Final audit and submission polish
+
+- Replaced generic visible fonts with locally hosted Fraunces and Nunito, including their license files.
+- Changed the cover credit to “By Parker & Pine” and removed repeated branding from the souvenir and image export.
+- Removed the remaining pictograph emoji codepoints and replaced navigation, home, sound, and narration glyphs with original SVG icons.
+- Improved dialog focus restoration and moved the launch chapter label away from the spaceship illustration.
+- Captured `submission-screenshot.png` from the personalized drawing workshop and documented all thirteen rubric checks in `FINAL_RUBRIC.md`.

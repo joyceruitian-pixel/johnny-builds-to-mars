@@ -145,3 +145,18 @@ Tests below used the running site in the in-app browser. The isolated `127.0.0.1
 | Reduced motion and narration on this version | NOT TESTED | These were tested in the earlier version, but not rerun after the expansion. Their original code and CSS remain. |
 | Live GitHub Pages | NOT TESTED | Files are static and use relative paths, but no live deployment was checked. |
 | Real child usability | NOT TESTED | No child feedback or usability session was collected. |
+
+## December 12, 2026 — Final audit
+
+| Check | Status | Actual result |
+| --- | --- | --- |
+| Font files | PASS | Fraunces and Nunito font files and their OFL licenses are present locally. Browser computed Fraunces for cover and story headings; font and JS assets served locally. |
+| Generic font and emoji source scan | PASS | No generic font family names or astral pictograph codepoints remained in child-facing HTML, CSS, or JavaScript. The rendered cover, workshop, and launch had no astral pictographs. |
+| Author credit | PASS | Rendered cover showed “By Parker & Pine.” Source search found no repeated child-facing brand text. |
+| SVG navigation | PASS | Previous and Next controls contained SVG arrows in the live launch scene; page turns worked in the earlier full playthrough. |
+| Eight workshop viewport sizes | PASS | Browser dimensions checked at 1920 × 1080, 1440 × 900, 1280 × 800, 1024 × 768, 768 × 1024, 844 × 390, 390 × 844, and 360 × 640. No horizontal document overflow; the drawing stage and navigation remained present. A one-pixel vertical measurement came from page transition framing. |
+| Other pages at all eight sizes | NOT TESTED | Earlier iteration tests covered the story pages at these sizes, but the final typography pass did not repeat every page-size combination. |
+| Final screenshot | PASS | `submission-screenshot.png` was captured from the running personalized workshop at 1280 × 800. |
+| Console errors during final cover, workshop, and launch checks | PASS | Browser log returned no errors. |
+| Physical touch, stylus, child usability | NOT TESTED | No physical device or child session was available. |
+| Public repository and Pages smoke test | NOT TESTED | This checkout has no Git remote or matching GitHub repository; there is no deployment URL to verify. |
